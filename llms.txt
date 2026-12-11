@@ -1,0 +1,42 @@
+# Stringer Pro
+
+> Stringer Pro ("The Midwestern Angler") is a fishing app for the public waters of Illinois, Iowa and Missouri. It puts every agency-listed public lake, pond and river in those three states on one map, together with state stocking reports, live USGS river levels, lake depth maps, bite forecasts and a private catch log. It is built by Taylor Streeter, an angler from DeSoto (Jackson County), Illinois. This website, www.stringerproapp.com, is the app's home page, help center and legal home.
+
+Key facts:
+
+- Name: "Stringer Pro" (two words). The paid tier inside the app is also called Stringer Pro. It is not related to "StringerPro: Stair Calculator", a different app on the App Store.
+- Coverage: Illinois, Iowa and Missouri only. 2,500+ public lakes, ponds and rivers; 2,200+ boat ramps, fishing piers and shore access points; 4,600+ stocking records; real depth maps on 200+ lakes. In Missouri: 980+ lakes, 90 rivers and trout streams, 530+ boat ramps and 8,000+ mapped brush piles.
+- Only genuinely public water is on the map: every water is listed by a state agency, and private ponds the public can't legally fish were removed.
+- Status (December 2026): free during early access (a beta test on Android and iPhone). The iPhone App Store release adds an optional subscription. There is no Google Play listing yet.
+- Free for everyone: the map and every public water, fishing regulations and statewide limits, catch log, creel counter and life list, private groups with a group feed and leaderboard, species guide and state records.
+- Stringer Pro subscription adds: full stocking reports (with what was stocked near you), agency fish surveys, depth contours, Bite Forecast and Best Water, the River read (what today's flow means for fishing), Your Patterns and the trout program.
+- Prices (U.S. App Store): $4.99 a month or $29.99 a year for one person, or $39.99 a year for the Family plan, which Apple Family Sharing shares with up to five other family members. Subscriptions renew automatically until cancelled and are billed and managed by Apple.
+- Accounts are optional. Browsing the map, limits, stocking, weather, species and records needs no sign-up. An account (email and password, age 13+) is only needed for the catch log, groups, group feed, leaderboard and profile.
+- Privacy: the app has no ads, no advertising or analytics SDKs, and does not sell data. There is no public feed; catches are visible only to the user and members of the private groups they join. Location is used only while the app is open. This website counts visits anonymously with GoatCounter (no cookies, no profiles).
+- Regulations in the app are a quick reference, not legal advice. Individual waters often post stricter rules. Anglers should check posted signs and the current rules from the Illinois DNR, Iowa DNR or Missouri Department of Conservation.
+- Data comes from the Illinois Department of Natural Resources, the Iowa Department of Natural Resources, the Missouri Department of Conservation, the U.S. Geological Survey, Open-Meteo and OpenStreetMap contributors. Stringer Pro is not affiliated with or endorsed by any of these agencies.
+- Contact (support, press, data corrections): stringerpro1@gmail.com
+
+## Website
+
+- [Home](https://www.stringerproapp.com/): what the app does, coverage numbers, a working preview of the app you can try in the browser, the data behind it and the founder's story
+- [Support](https://www.stringerproapp.com/support.html): free vs. Pro, prices, subscribing, Family Sharing, restoring and cancelling on iPhone, password reset, deleting an account, reporting and blocking, where the fishing data comes from, and how to report a mistake
+- [Early access](https://www.stringerproapp.com/join.html): how beta testers install the app on Android and iPhone
+
+## Legal
+
+- [Privacy Policy](https://www.stringerproapp.com/privacy.html): what the app collects, which service providers receive it (Supabase, Resend, Apple, RevenueCat, Expo, Open-Meteo), location use, and user choices
+- [Terms of Use](https://www.stringerproapp.com/terms.html): accounts, the subscription, community content rules and the fishing-regulations disclaimer
+
+## Official fishing regulations
+
+- [Illinois DNR fishing](https://ifishillinois.org): Illinois regulations and fishing information
+- [Iowa DNR fishing](https://www.iowadnr.gov/things-do/fishing): Iowa regulations and fishing information
+- [Missouri Department of Conservation regulations](https://mdc.mo.gov/fishing/regulations): Missouri fishing regulations
+
+## Optional
+
+- [Features](https://www.stringerproapp.com/#features): the main features, one paragraph each
+- [In-browser preview](https://www.stringerproapp.com/#preview): an interactive mock-up of the app using its real Illinois stocking and lake records
+- [The data](https://www.stringerproapp.com/#data): why the app gathers public agency records into one place
+- [Story](https://www.stringerproapp.com/#story): who builds the app and the rules it follows

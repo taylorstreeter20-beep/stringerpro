@@ -1,0 +1,16 @@
+# robots.txt for www.stringerproapp.com (Stringer Pro, The Midwestern Angler)
+#
+# Every page here is public. Search engines and AI assistants are welcome
+# to read and cite the site. A plain-language summary for AI tools is at
+# https://www.stringerproapp.com/llms.txt
+#
+# confirmed.html and reset.html are one-time landing pages for account
+# emails (email confirmation and password reset). They hold nothing worth
+# indexing, so crawlers are asked to skip them.
+
+User-agent: *
+Allow: /
+Disallow: /confirmed.html
+Disallow: /reset.html
+
+Sitemap: https://www.stringerproapp.com/sitemap.xml
