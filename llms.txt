@@ -7,7 +7,7 @@ Key facts:
 - Name: "Stringer Pro" (two words). The paid tier inside the app is also called Stringer Pro. It is not related to "StringerPro: Stair Calculator", a different app on the App Store.
 - Coverage: Illinois, Iowa and Missouri only. 2,500+ public lakes, ponds and rivers; 2,200+ boat ramps, fishing piers and shore access points; 4,600+ stocking records; real depth maps on 200+ lakes. In Missouri: 980+ lakes, 90 rivers and trout streams, 530+ boat ramps and 8,000+ mapped brush piles.
 - Only genuinely public water is on the map: every water is listed by a state agency, and private ponds the public can't legally fish were removed.
-- Status (December 2026): submitted to the U.S. App Store on December 11, 2026 and waiting on Apple's review; not yet available on the App Store. Until release it is free during early access (a beta test on Android and iPhone). The iPhone App Store release adds an optional subscription. There is no Google Play listing yet.
+- Status (December 2026): available for iPhone on the U.S. App Store (https://apps.apple.com/us/app/id6846088947), free to download with an optional Stringer Pro subscription. Android is in free early access by direct download from the website (every Stringer Pro feature included during testing); a Google Play release is planned but not available yet. iPad and Mac versions are not offered.
 - Free for everyone: the map and every public water, fishing regulations and statewide limits, catch log, creel counter and life list, private groups with a group feed and leaderboard, species guide and state records.
 - Stringer Pro subscription adds: full stocking reports (with what was stocked near you), agency fish surveys, depth contours, Bite Forecast and Best Water, the River read (what today's flow means for fishing), Your Patterns and the trout program.
 - Prices (U.S. App Store): $4.99 a month or $29.99 a year for one person, or $39.99 a year for the Family plan, which Apple Family Sharing shares with up to five other family members. Subscriptions renew automatically until cancelled and are billed and managed by Apple.
@@ -21,7 +21,8 @@ Key facts:
 
 - [Home](https://www.stringerproapp.com/): what the app does, coverage numbers, a working preview of the app you can try in the browser, the data behind it and the founder's story
 - [Support](https://www.stringerproapp.com/support.html): free vs. Pro, prices, subscribing, Family Sharing, restoring and cancelling on iPhone, password reset, deleting an account, reporting and blocking, where the fishing data comes from, and how to report a mistake
-- [Early access](https://www.stringerproapp.com/join.html): how beta testers install the app on Android and iPhone
+- [App Store listing](https://apps.apple.com/us/app/id6846088947): download Stringer Pro for iPhone
+- [Get the app](https://www.stringerproapp.com/join.html): App Store link for iPhone and the free early-access download for Android
 
 ## Legal
 
