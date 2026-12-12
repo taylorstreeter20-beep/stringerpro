@@ -6,7 +6,7 @@
 <title>Stringer Pro — The Midwestern Angler</title>
 <meta name="description" content="Every public fishing water in Illinois, Iowa and Missouri — stocking reports, live river levels, lake depth maps, bite forecasts and a catch log that learns your patterns. Built by an angler in DeSoto, Illinois.">
 <meta property="og:title" content="Stringer Pro — The Midwestern Angler">
-<meta property="og:description" content="2,500+ public waters across Illinois, Iowa + Missouri. Stocking reports, live rivers, depth maps, bite forecasts. Free during early access.">
+<meta property="og:description" content="2,500+ public waters across Illinois, Iowa + Missouri. Stocking reports, live rivers, depth maps, bite forecasts. Free during early access — coming soon to the App Store.">
 <meta property="og:image" content="https://www.stringerproapp.com/assets/og-card.jpg?v=3states">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -54,6 +54,26 @@
   .herostats { position: relative; display: flex; justify-content: center; gap: clamp(18px, 5vw, 60px); flex-wrap: wrap; padding: 26px 22px 40px; }
   .hs .n { font-family: "Playfair Display", Georgia, serif; font-weight: 800; font-size: 34px; color: var(--gold-soft); }
   .hs .l { font-size: 14.5px; color: rgba(240,234,217,.85); letter-spacing: .06em; text-transform: uppercase; }
+
+  .news { display: inline-flex; align-items: center; gap: 10px; background: rgba(20,42,29,.55); border: 1px solid rgba(231,198,107,.6); color: var(--cream); text-decoration: none; border-radius: 999px; padding: 6px 18px 6px 6px; font-size: 15.5px; font-weight: 600; margin-bottom: 24px; backdrop-filter: blur(4px); }
+  .news b { background: var(--gold); color: var(--pine); border-radius: 999px; padding: 3px 12px; font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; font-weight: 800; }
+  .news:hover { border-color: var(--gold-soft); }
+
+  /* launch progress */
+  .progress { background: var(--cream); border-bottom: 1px solid var(--hairline); padding: 64px 0; }
+  .steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 34px; }
+  @media (max-width: 1000px) { .steps { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); } }
+  .steps li { background: #fff; border: 1px solid var(--hairline); border-radius: 14px; padding: 18px 18px 20px; }
+  .steps .st { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; border-radius: 999px; padding: 4px 11px; }
+  .steps .done .st { background: var(--forest); color: var(--cream); }
+  .steps .done .st::before { content: "✓ "; }
+  .steps .now { border: 2px solid var(--gold); box-shadow: 0 10px 28px rgba(201,162,63,.22); }
+  .steps .now .st { background: var(--gold); color: var(--pine); }
+  .steps .next { background: transparent; border-style: dashed; border-color: rgba(34,57,43,.4); }
+  .steps .next .st { border: 1.5px solid var(--ink-soft); color: var(--ink-soft); padding: 3px 10px; }
+  .steps h3 { font-family: "Playfair Display", Georgia, serif; font-size: 19.5px; line-height: 1.2; margin-top: 12px; }
+  .steps p { color: var(--ink-soft); font-size: 15px; margin-top: 6px; }
+  .steps a { color: var(--forest); font-weight: 700; }
 
   /* sections */
   section { padding: 72px 0; }
@@ -169,6 +189,7 @@
     <img src="assets/badge.png" alt="The Midwestern Angler badge">
     <span class="name">Stringer Pro</span>
     <div class="navlinks">
+      <a href="#progress">Launch</a>
       <a href="#features">Features</a>
       <a href="#preview">Preview</a>
       <a href="#data">The data</a>
@@ -181,6 +202,7 @@
 <header>
   <div class="scrim"></div>
   <div class="heroin">
+    <a class="news" href="#progress"><b>News</b> Submitted to the App Store — now in Apple's review →</a>
     <div class="eyebrow">Built by anglers · For anglers</div>
     <h1>Know the water<br>before <span class="gold-i">you go.</span></h1>
     <div class="sub">Every public fishing water in Illinois, Iowa and Missouri — with the stocking reports, live river levels and depth maps anglers usually dig out of government websites one page at a time.</div>
@@ -196,6 +218,21 @@
     <div class="hs"><div class="n">200+</div><div class="l">lake depth maps</div></div>
   </div>
 </header>
+
+<section class="progress" id="progress">
+  <div class="wrap">
+    <div class="kicker">Launch progress</div>
+    <h2>Almost to the <span class="gold-i">App Store.</span></h2>
+    <div class="lede">Stringer Pro went to Apple for review on December 11, 2026. Here's where things stand. We'll update this page as each step lands.</div>
+    <ol class="steps">
+      <li class="done"><span class="st">Done</span><h3>Three states, one map</h3><p>Illinois, Iowa and Missouri: 2,500+ public waters with stocking reports, live rivers and depth maps.</p></li>
+      <li class="done"><span class="st">Done</span><h3>Android early access</h3><p>Android testers install the app straight from this site. No invite needed.</p></li>
+      <li class="done"><span class="st">Done · Dec 11</span><h3>Submitted to the App Store</h3><p>The iPhone app and the Stringer Pro subscription are with Apple for review.</p></li>
+      <li class="now"><span class="st">In review</span><h3>iPhone beta on TestFlight</h3><p>A one-tap iPhone beta link is in Apple's beta review. It goes on the <a href="join.html">early access page</a> as soon as it's approved.</p></li>
+      <li class="next"><span class="st">Up next</span><h3>App Store launch</h3><p>A free download on the App Store, with an optional Stringer Pro subscription. Check back here for launch day.</p></li>
+    </ol>
+  </div>
+</section>
 
 <section id="features">
   <div class="wrap">
